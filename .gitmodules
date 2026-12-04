@@ -14,6 +14,9 @@
 [submodule "mdgc"]
 	path = mdgc
 	url = https://github.com/boennecd/mdgc
+[submodule "mssm"]
+	path = mssm
+	url = https://github.com/boennecd/mssm
 [submodule "psqn"]
 	path = psqn
 	url = https://github.com/boennecd/psqn
